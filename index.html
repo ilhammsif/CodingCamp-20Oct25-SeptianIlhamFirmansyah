@@ -3,41 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Company Profile</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Home - SIF Company</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <h1>My Company</h1>
-        <p>Selamat Datang Di Web Saya</p>
-    </header>
 
-    <main>
-        <section id="about">
-            <h2>About Us</h2>
-            <p>We are a company dedicated to providing the best services for our clients.</p>
-        </section>
+    <!-- NAVBAR -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Our Profile</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <form id="contactForm">
-                <label>Name:</label>
-                <input type="text" id="name" required>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Welcome to <span>SIF Company</span></h1>
+            <p class="greeting">Hi, <span id="username"></span> 👋</p>
+            <p>
+                We build modern technology solutions to help businesses grow faster
+                and smarter with digital transformation.
+            </p>
+            <a href="profile.html" class="btn-primary">Learn More</a>
+        </div>
+        <div class="hero-img">
+            <img src="images/OIP.webp" alt="Company Banner">
+        </div>
+    </section>
 
-                <label>Email:</label>
-                <input type="email" id="email" required>
-
-                <label>Phone Number:</label>
-                <input type="text" id="phone" required>
-
-                <label>Message:</label>
-                <textarea id="message" required></textarea>
-
-                <button type="submit">Submit</button>
-            </form>
-        </section>
-    </main>
-
-    <script src="script.js"></script>
+    <script>
+        // Greeting name via JavaScript
+        let name = prompt("Enter your name:");
+        document.getElementById("username").innerText = name ? name : "Guest";
+    </script>
 </body>
 </html>
